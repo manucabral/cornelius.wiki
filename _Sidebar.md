@@ -1,10 +1,12 @@
-## cursor
-- get
-- set
-- press
-- is_pressed
+## [Cursor](https://github.com/manucabral/cornelius/wiki/Cursor)
+- [Functions](https://github.com/manucabral/cornelius/wiki/Cursor#functions)
+  - [get](https://github.com/manucabral/cornelius/wiki/Cursor#get)
+  - [set](https://github.com/manucabral/cornelius/wiki/Cursor#set)
+  - [press](https://github.com/manucabral/cornelius/wiki/Cursor#press)
+  - [is_pressed](https://github.com/manucabral/cornelius/wiki/Cursor#is_pressed)
 
-## keyboard
-- press
-- release
-- is_pressed
+## [Keyboard](https://github.com/manucabral/cornelius/wiki/Keyboard)
+- [Functions](https://github.com/manucabral/cornelius/wiki/Keyboard#functions)
+  - [press](https://github.com/manucabral/cornelius/wiki/Keyboard#press)
+  - [release](https://github.com/manucabral/cornelius/wiki/Keyboard#release)
+  - [is_pressed](https://github.com/manucabral/cornelius/wiki/Keyboard#is_pressed)
