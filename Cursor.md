@@ -1,9 +1,13 @@
 The Cursor class contains methods for controlling and monitoring the mouse.
 
-## get()
+## Functions
+### get()
 
-## set()
+### set()
 
-## press()
+### press()
 
-## is_pressed()
+### is_pressed()
+
+## Constants
+None
