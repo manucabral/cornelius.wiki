@@ -1,5 +1,5 @@
 ## [Cursor](https://github.com/manucabral/cornelius/wiki/Cursor)
-- [Functions](https://github.com/manucabral/cornelius/wiki/Cursor#functions)
+- [Functions](https://github.com/manucabral/cornelius/wiki/Cursor#methods)
   - [get](https://github.com/manucabral/cornelius/wiki/Cursor#get)
   - [set](https://github.com/manucabral/cornelius/wiki/Cursor#set)
   - [press](https://github.com/manucabral/cornelius/wiki/Cursor#press)
