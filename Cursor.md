@@ -29,7 +29,7 @@ _class_ cornelius.**Cursor**
 
   **Returns ->** _None_
 
-- ### is_pressed(button)
+- ### `is_pressed(button)`
   **Parameters**
   - **button** _(int)_: The button id to check (1: left, 2: right)
 
