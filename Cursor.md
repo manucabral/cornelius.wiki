@@ -20,12 +20,35 @@ _class_ cornelius.**Cursor**
 
   **Returns ->** _None_
 
-- ### `press(button, repeat)`
+- ### `press(button)`
   Press a mouse button
   
   **Parameters**
   - **button** _(int)_: The button id to press (1: left, 2: right)
-  - **repeat** _(int)_: The number of times to press, default 1
+
+  **Returns ->** _None_
+
+- ### `release(button)`
+  Release a mouse button
+  
+  **Parameters**
+  - **button** _(int)_: The button id to release (1: left, 2: right)
+
+  **Returns ->** _None_
+
+- ### `left_click(delay)`
+  Send a left click
+  
+  **Parameters**
+  - **delay** _(float)_: Delay between clicks in seconds
+
+  **Returns ->** _None_
+
+- ### `right_click(delay)`
+  Send a right click
+  
+  **Parameters**
+  - **delay** _(float)_: Delay between clicks in seconds
 
   **Returns ->** _None_
 
@@ -36,5 +59,5 @@ _class_ cornelius.**Cursor**
   **Returns ->** _(boolean)_ True if pressed, False otherwise
 
 ## Constants
-- _class_ cornelius.Cursor.**RIGHT_BUTTON**
 - _class_ cornelius.Cursor.**LEFT_BUTTON**
+- _class_ cornelius.Cursor.**RIGHT_BUTTON**
