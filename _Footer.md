@@ -1,1 +1,1 @@
-[Home]() - [Keyboard](https://github.com/manucabral/cornelius/wiki/Keyboard)
+[Home](https://github.com/manucabral/cornelius/wiki) - [Cursor](https://github.com/manucabral/cornelius/wiki/Cursor) - [Keyboard](https://github.com/manucabral/cornelius/wiki/Keyboard)
