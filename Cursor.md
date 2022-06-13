@@ -26,6 +26,9 @@ _class_ cornelius.**Cursor**
   **Parameters**
   - **button** _(int)_: The button id to press (1: left, 2: right)
 
+  **Raises**
+  - **InvalidButtonException** *(CorneliusException)*: If the button is not **valid**
+
   **Returns ->** _None_
 
 - ### `release(button)`
@@ -33,6 +36,9 @@ _class_ cornelius.**Cursor**
   
   **Parameters**
   - **button** _(int)_: The button id to release (1: left, 2: right)
+
+  **Raises**
+  - **InvalidButtonException** *(CorneliusException)*: If the button is not **valid**
 
   **Returns ->** _None_
 
@@ -55,6 +61,9 @@ _class_ cornelius.**Cursor**
 - ### `is_pressed(button)`
   **Parameters**
   - **button** _(int)_: The button id to check (1: left, 2: right)
+
+  **Raises**
+  - **InvalidButtonException** *(CorneliusException)*: If the button is not **valid**
 
   **Returns ->** _(boolean)_ True if pressed, False otherwise
 
